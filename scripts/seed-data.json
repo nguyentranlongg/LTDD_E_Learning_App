@@ -1,0 +1,966 @@
+{
+  "courses": [
+    {
+      "title": "PHP in One Click",
+      "instructor": "Ramono Wutschner",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Code",
+      "level": "Beginner",
+      "price": 59,
+      "discount": 0,
+      "rating": 4.5,
+      "reviewCount": 3,
+      "students": 3200,
+      "image": "php-course",
+      "isBestSeller": false,
+      "description": "Build dynamic websites with PHP from zero: syntax, forms, sessions and connecting to MySQL.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Introduction to PHP",
+          "duration": 8,
+          "content": "In this lesson \"Introduction to PHP\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Variables and Data Types",
+          "duration": 15,
+          "content": "In this lesson \"Variables and Data Types\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Control Flow",
+          "duration": 22,
+          "content": "In this lesson \"Control Flow\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Functions",
+          "duration": 29,
+          "content": "In this lesson \"Functions\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Working with Forms",
+          "duration": 11,
+          "content": "In this lesson \"Working with Forms\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l6",
+          "title": "Connecting to MySQL",
+          "duration": 18,
+          "content": "In this lesson \"Connecting to MySQL\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Alex",
+          "rating": 5,
+          "comment": "Great course! Learned a lot."
+        },
+        {
+          "id": "r2",
+          "name": "Maria",
+          "rating": 4,
+          "comment": "Good explanations, clear structure."
+        },
+        {
+          "id": "r3",
+          "name": "David",
+          "rating": 5,
+          "comment": "Could use more real-world examples."
+        }
+      ]
+    },
+    {
+      "title": "Python Introduction",
+      "instructor": "Ramono Wutschner",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Code",
+      "level": "Beginner",
+      "price": 39,
+      "discount": 0,
+      "rating": 4.7,
+      "reviewCount": 100,
+      "students": 5400,
+      "image": "python-course",
+      "isBestSeller": true,
+      "description": "The friendliest way to start programming. Learn Python basics and write your first useful scripts.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Why Python?",
+          "duration": 15,
+          "content": "In this lesson \"Why Python?\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Variables and Types",
+          "duration": 22,
+          "content": "In this lesson \"Variables and Types\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Lists and Dictionaries",
+          "duration": 29,
+          "content": "In this lesson \"Lists and Dictionaries\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Loops",
+          "duration": 11,
+          "content": "In this lesson \"Loops\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Functions",
+          "duration": 18,
+          "content": "In this lesson \"Functions\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l6",
+          "title": "Mini Project: To-do App",
+          "duration": 25,
+          "content": "In this lesson \"Mini Project: To-do App\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Maria",
+          "rating": 4,
+          "comment": "Good explanations, clear structure."
+        },
+        {
+          "id": "r2",
+          "name": "David",
+          "rating": 5,
+          "comment": "Could use more real-world examples."
+        },
+        {
+          "id": "r3",
+          "name": "Linh",
+          "rating": 4,
+          "comment": "Very practical, highly recommend."
+        }
+      ]
+    },
+    {
+      "title": "Website Design",
+      "instructor": "Ramono Wutschner",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Design",
+      "level": "Beginner",
+      "price": 59,
+      "discount": 0,
+      "rating": 4.5,
+      "reviewCount": 197,
+      "students": 2100,
+      "image": "website-design",
+      "isBestSeller": false,
+      "description": "Design beautiful, modern websites. Layout, color, typography and responsive design principles.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Design Thinking for the Web",
+          "duration": 22,
+          "content": "In this lesson \"Design Thinking for the Web\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Grid and Layout",
+          "duration": 29,
+          "content": "In this lesson \"Grid and Layout\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Color Theory",
+          "duration": 11,
+          "content": "In this lesson \"Color Theory\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Typography for Web",
+          "duration": 18,
+          "content": "In this lesson \"Typography for Web\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Responsive Design",
+          "duration": 25,
+          "content": "In this lesson \"Responsive Design\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "David",
+          "rating": 5,
+          "comment": "Could use more real-world examples."
+        },
+        {
+          "id": "r2",
+          "name": "Linh",
+          "rating": 4,
+          "comment": "Very practical, highly recommend."
+        },
+        {
+          "id": "r3",
+          "name": "Minh",
+          "rating": 5,
+          "comment": "Easy to follow for beginners."
+        }
+      ]
+    },
+    {
+      "title": "UX Research For Beginners",
+      "instructor": "Olivia Wang",
+      "instructorAvatar": "professional-woman-portrait",
+      "category": "Design",
+      "level": "Beginner",
+      "price": 29,
+      "discount": 20,
+      "rating": 4.6,
+      "reviewCount": 294,
+      "students": 1782,
+      "image": "ux-research",
+      "isBestSeller": false,
+      "description": "Understand your users before you design. Interviews, surveys, personas and usability testing.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "What is UX Research?",
+          "duration": 29,
+          "content": "In this lesson \"What is UX Research?\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "User Interviews",
+          "duration": 11,
+          "content": "In this lesson \"User Interviews\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Surveys",
+          "duration": 18,
+          "content": "In this lesson \"Surveys\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Personas",
+          "duration": 25,
+          "content": "In this lesson \"Personas\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Usability Testing",
+          "duration": 32,
+          "content": "In this lesson \"Usability Testing\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Linh",
+          "rating": 4,
+          "comment": "Very practical, highly recommend."
+        },
+        {
+          "id": "r2",
+          "name": "Minh",
+          "rating": 5,
+          "comment": "Easy to follow for beginners."
+        },
+        {
+          "id": "r3",
+          "name": "Alex",
+          "rating": 4,
+          "comment": "Great course! Learned a lot."
+        }
+      ]
+    },
+    {
+      "title": "UX Foundation",
+      "instructor": "Sara Weise",
+      "instructorAvatar": "professional-woman-portrait",
+      "category": "Design",
+      "level": "Beginner",
+      "price": 51,
+      "discount": 0,
+      "rating": 4.8,
+      "reviewCount": 391,
+      "students": 4300,
+      "image": "ux-foundation-course",
+      "isBestSeller": true,
+      "description": "The core concepts of user experience design: user flows, wireframes, prototypes and feedback.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Introduction to UX",
+          "duration": 11,
+          "content": "In this lesson \"Introduction to UX\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Understanding Users",
+          "duration": 18,
+          "content": "In this lesson \"Understanding Users\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "User Flows",
+          "duration": 25,
+          "content": "In this lesson \"User Flows\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Wireframing Basics",
+          "duration": 32,
+          "content": "In this lesson \"Wireframing Basics\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Prototyping",
+          "duration": 14,
+          "content": "In this lesson \"Prototyping\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l6",
+          "title": "Usability Testing",
+          "duration": 21,
+          "content": "In this lesson \"Usability Testing\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Minh",
+          "rating": 5,
+          "comment": "Easy to follow for beginners."
+        },
+        {
+          "id": "r2",
+          "name": "Alex",
+          "rating": 4,
+          "comment": "Great course! Learned a lot."
+        },
+        {
+          "id": "r3",
+          "name": "Maria",
+          "rating": 5,
+          "comment": "Good explanations, clear structure."
+        }
+      ]
+    },
+    {
+      "title": "Digital Portrait",
+      "instructor": "Ramono Wutschner",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Design",
+      "level": "Intermediate",
+      "price": 67,
+      "discount": 15,
+      "rating": 4.5,
+      "reviewCount": 488,
+      "students": 657,
+      "image": "digital-portrait",
+      "isBestSeller": false,
+      "description": "Paint stunning digital portraits. Anatomy, light and shadow, and a full painting workflow.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Tools and Setup",
+          "duration": 18,
+          "content": "In this lesson \"Tools and Setup\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Face Anatomy",
+          "duration": 25,
+          "content": "In this lesson \"Face Anatomy\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Sketching",
+          "duration": 32,
+          "content": "In this lesson \"Sketching\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Light and Shadow",
+          "duration": 14,
+          "content": "In this lesson \"Light and Shadow\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Coloring",
+          "duration": 21,
+          "content": "In this lesson \"Coloring\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l6",
+          "title": "Final Touches",
+          "duration": 28,
+          "content": "In this lesson \"Final Touches\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Alex",
+          "rating": 4,
+          "comment": "Great course! Learned a lot."
+        },
+        {
+          "id": "r2",
+          "name": "Maria",
+          "rating": 5,
+          "comment": "Good explanations, clear structure."
+        },
+        {
+          "id": "r3",
+          "name": "David",
+          "rating": 4,
+          "comment": "Could use more real-world examples."
+        }
+      ]
+    },
+    {
+      "title": "Creative Art Design",
+      "instructor": "Kelly Hamilton",
+      "instructorAvatar": "professional-woman-portrait",
+      "category": "Design",
+      "level": "Intermediate",
+      "price": 89,
+      "discount": 0,
+      "rating": 4.4,
+      "reviewCount": 585,
+      "students": 1233,
+      "image": "creative-art-design-course",
+      "isBestSeller": false,
+      "description": "Unlock your creativity with composition, shapes and color for posters and illustrations.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Creativity Mindset",
+          "duration": 25,
+          "content": "In this lesson \"Creativity Mindset\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Composition",
+          "duration": 32,
+          "content": "In this lesson \"Composition\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Shapes and Forms",
+          "duration": 14,
+          "content": "In this lesson \"Shapes and Forms\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Color Harmony",
+          "duration": 21,
+          "content": "In this lesson \"Color Harmony\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Poster Project",
+          "duration": 28,
+          "content": "In this lesson \"Poster Project\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Maria",
+          "rating": 5,
+          "comment": "Good explanations, clear structure."
+        },
+        {
+          "id": "r2",
+          "name": "David",
+          "rating": 4,
+          "comment": "Could use more real-world examples."
+        },
+        {
+          "id": "r3",
+          "name": "Linh",
+          "rating": 5,
+          "comment": "Very practical, highly recommend."
+        }
+      ]
+    },
+    {
+      "title": "Workspace Decor",
+      "instructor": "Ruth Dominguez",
+      "instructorAvatar": "professional-woman-portrait",
+      "category": "Business",
+      "level": "Beginner",
+      "price": 19,
+      "discount": 0,
+      "rating": 4.3,
+      "reviewCount": 682,
+      "students": 330,
+      "image": "workspace-decor",
+      "isBestSeller": false,
+      "description": "Create a productive and beautiful workspace at home or in the office.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Why Your Space Matters",
+          "duration": 32,
+          "content": "In this lesson \"Why Your Space Matters\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Lighting",
+          "duration": 14,
+          "content": "In this lesson \"Lighting\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Furniture and Ergonomics",
+          "duration": 21,
+          "content": "In this lesson \"Furniture and Ergonomics\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Plants and Decor",
+          "duration": 28,
+          "content": "In this lesson \"Plants and Decor\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "David",
+          "rating": 4,
+          "comment": "Could use more real-world examples."
+        },
+        {
+          "id": "r2",
+          "name": "Linh",
+          "rating": 5,
+          "comment": "Very practical, highly recommend."
+        },
+        {
+          "id": "r3",
+          "name": "Minh",
+          "rating": 4,
+          "comment": "Easy to follow for beginners."
+        }
+      ]
+    },
+    {
+      "title": "Packaging Design",
+      "instructor": "Hui Anderson",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Business",
+      "level": "Advanced",
+      "price": 89,
+      "discount": 30,
+      "rating": 4.6,
+      "reviewCount": 779,
+      "students": 1233,
+      "image": "packaging-design",
+      "isBestSeller": true,
+      "description": "Design packaging that sells: branding, materials, dielines and print-ready files.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Packaging and Branding",
+          "duration": 14,
+          "content": "In this lesson \"Packaging and Branding\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Research the Market",
+          "duration": 21,
+          "content": "In this lesson \"Research the Market\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Materials",
+          "duration": 28,
+          "content": "In this lesson \"Materials\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Dielines",
+          "duration": 10,
+          "content": "In this lesson \"Dielines\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Print-ready Files",
+          "duration": 17,
+          "content": "In this lesson \"Print-ready Files\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l6",
+          "title": "Case Study",
+          "duration": 24,
+          "content": "In this lesson \"Case Study\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Linh",
+          "rating": 5,
+          "comment": "Very practical, highly recommend."
+        },
+        {
+          "id": "r2",
+          "name": "Minh",
+          "rating": 4,
+          "comment": "Easy to follow for beginners."
+        },
+        {
+          "id": "r3",
+          "name": "Alex",
+          "rating": 5,
+          "comment": "Great course! Learned a lot."
+        }
+      ]
+    },
+    {
+      "title": "Palettes for Your App",
+      "instructor": "Dennis Sweeney",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Design",
+      "level": "Intermediate",
+      "price": 45,
+      "discount": 0,
+      "rating": 4.7,
+      "reviewCount": 876,
+      "students": 980,
+      "image": "palettes-app-course",
+      "isBestSeller": false,
+      "description": "Pick color palettes that look great and stay accessible in mobile apps.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Color Basics",
+          "duration": 21,
+          "content": "In this lesson \"Color Basics\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Building a Palette",
+          "duration": 28,
+          "content": "In this lesson \"Building a Palette\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Accessibility and Contrast",
+          "duration": 10,
+          "content": "In this lesson \"Accessibility and Contrast\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Dark Mode Palettes",
+          "duration": 17,
+          "content": "In this lesson \"Dark Mode Palettes\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Minh",
+          "rating": 4,
+          "comment": "Easy to follow for beginners."
+        },
+        {
+          "id": "r2",
+          "name": "Alex",
+          "rating": 5,
+          "comment": "Great course! Learned a lot."
+        },
+        {
+          "id": "r3",
+          "name": "Maria",
+          "rating": 4,
+          "comment": "Good explanations, clear structure."
+        }
+      ]
+    },
+    {
+      "title": "Typography in UI Design",
+      "instructor": "Christian Hayes",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Writing",
+      "level": "Intermediate",
+      "price": 49,
+      "discount": 10,
+      "rating": 4.6,
+      "reviewCount": 973,
+      "students": 1120,
+      "image": "typography-ui-design-course",
+      "isBestSeller": false,
+      "description": "Make text readable and beautiful in user interfaces: type scales, pairing and hierarchy.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Anatomy of Type",
+          "duration": 28,
+          "content": "In this lesson \"Anatomy of Type\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Choosing Fonts",
+          "duration": 10,
+          "content": "In this lesson \"Choosing Fonts\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Type Scale",
+          "duration": 17,
+          "content": "In this lesson \"Type Scale\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Hierarchy",
+          "duration": 24,
+          "content": "In this lesson \"Hierarchy\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Font Pairing",
+          "duration": 31,
+          "content": "In this lesson \"Font Pairing\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Alex",
+          "rating": 5,
+          "comment": "Great course! Learned a lot."
+        },
+        {
+          "id": "r2",
+          "name": "Maria",
+          "rating": 4,
+          "comment": "Good explanations, clear structure."
+        },
+        {
+          "id": "r3",
+          "name": "David",
+          "rating": 5,
+          "comment": "Could use more real-world examples."
+        }
+      ]
+    },
+    {
+      "title": "English for Developers",
+      "instructor": "Olivia Wang",
+      "instructorAvatar": "professional-woman-portrait",
+      "category": "Language",
+      "level": "Beginner",
+      "price": 25,
+      "discount": 0,
+      "rating": 4.5,
+      "reviewCount": 1070,
+      "students": 2600,
+      "image": "ux-foundation-course",
+      "isBestSeller": false,
+      "description": "Read documentation, write commit messages and join meetings in English with confidence.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Tech Vocabulary",
+          "duration": 10,
+          "content": "In this lesson \"Tech Vocabulary\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Reading Documentation",
+          "duration": 17,
+          "content": "In this lesson \"Reading Documentation\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Writing Commit Messages",
+          "duration": 24,
+          "content": "In this lesson \"Writing Commit Messages\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Speaking in Meetings",
+          "duration": 31,
+          "content": "In this lesson \"Speaking in Meetings\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Job Interviews",
+          "duration": 13,
+          "content": "In this lesson \"Job Interviews\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Maria",
+          "rating": 4,
+          "comment": "Good explanations, clear structure."
+        },
+        {
+          "id": "r2",
+          "name": "David",
+          "rating": 5,
+          "comment": "Could use more real-world examples."
+        },
+        {
+          "id": "r3",
+          "name": "Linh",
+          "rating": 4,
+          "comment": "Very practical, highly recommend."
+        }
+      ]
+    },
+    {
+      "title": "Short Film Making",
+      "instructor": "Hui Anderson",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Movie",
+      "level": "Beginner",
+      "price": 69,
+      "discount": 25,
+      "rating": 4.4,
+      "reviewCount": 1167,
+      "students": 540,
+      "image": "creative-art-design-course",
+      "isBestSeller": false,
+      "description": "Plan, shoot and edit your first short film using only a smartphone.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Storytelling",
+          "duration": 17,
+          "content": "In this lesson \"Storytelling\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Script Writing",
+          "duration": 24,
+          "content": "In this lesson \"Script Writing\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Shooting with a Phone",
+          "duration": 31,
+          "content": "In this lesson \"Shooting with a Phone\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Sound",
+          "duration": 13,
+          "content": "In this lesson \"Sound\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l5",
+          "title": "Editing Basics",
+          "duration": 20,
+          "content": "In this lesson \"Editing Basics\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "David",
+          "rating": 5,
+          "comment": "Could use more real-world examples."
+        },
+        {
+          "id": "r2",
+          "name": "Linh",
+          "rating": 4,
+          "comment": "Very practical, highly recommend."
+        },
+        {
+          "id": "r3",
+          "name": "Minh",
+          "rating": 5,
+          "comment": "Easy to follow for beginners."
+        }
+      ]
+    },
+    {
+      "title": "Business Writing Essentials",
+      "instructor": "Christian Hayes",
+      "instructorAvatar": "teacher-avatar",
+      "category": "Writing",
+      "level": "Beginner",
+      "price": 35,
+      "discount": 0,
+      "rating": 4.2,
+      "reviewCount": 1264,
+      "students": 760,
+      "image": "workspace-decor",
+      "isBestSeller": false,
+      "description": "Write clear emails, reports and proposals that get results.",
+      "lessons": [
+        {
+          "id": "l1",
+          "title": "Clear Writing Rules",
+          "duration": 24,
+          "content": "In this lesson \"Clear Writing Rules\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l2",
+          "title": "Professional Emails",
+          "duration": 31,
+          "content": "In this lesson \"Professional Emails\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l3",
+          "title": "Reports",
+          "duration": 13,
+          "content": "In this lesson \"Reports\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        },
+        {
+          "id": "l4",
+          "title": "Proposals",
+          "duration": 20,
+          "content": "In this lesson \"Proposals\" you will learn the key ideas step by step, see examples, and finish with a short exercise to practice what you learned."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "name": "Linh",
+          "rating": 4,
+          "comment": "Very practical, highly recommend."
+        },
+        {
+          "id": "r2",
+          "name": "Minh",
+          "rating": 5,
+          "comment": "Easy to follow for beginners."
+        },
+        {
+          "id": "r3",
+          "name": "Alex",
+          "rating": 4,
+          "comment": "Great course! Learned a lot."
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "name": "Martha Rosie",
+      "email": "demo@elearning.com",
+      "password": "123456",
+      "avatar": "professional-woman-portrait",
+      "role": "UX/UI Designer",
+      "wishlist": [],
+      "cart": [],
+      "enrolled": []
+    }
+  ]
+}
